@@ -1,0 +1,61 @@
+CREATE TABLE Teacher (
+    TeacherID INT IDENTITY(1,1) PRIMARY KEY,
+    FirstName NVARCHAR(50),
+    LastName NVARCHAR(50),
+    Gender CHAR(1),
+    Subject NVARCHAR(50)
+);
+CREATE TABLE Pupil (
+    PupilID INT IDENTITY(1,1) PRIMARY KEY,
+    FirstName NVARCHAR(50),
+    LastName NVARCHAR(50),
+    Gender CHAR(1),
+    Class NVARCHAR(20)
+);
+CREATE TABLE TeacherPupil (
+    TeacherID INT,
+    PupilID INT,
+    PRIMARY KEY (TeacherID, PupilID),
+    FOREIGN KEY (TeacherID) REFERENCES Teacher(TeacherID),
+    FOREIGN KEY (PupilID) REFERENCES Pupil(PupilID)
+);
+
+INSERT INTO Teacher (FirstName, LastName, Gender, Subject) VALUES
+(N'ანა', N'კაპანაძე', 'F', N'მათემატიკა'),
+(N'გიორგი', N'მელქაძე', 'M', N'ფიზიკა'),
+(N'მარია', N'წერეთელი', 'F', N'ინგლისური');
+
+
+INSERT INTO Pupil (FirstName, LastName, Gender, Class) VALUES
+(N'გიორგი', N'კობახიძე', 'M', '10A'),
+(N'მარიამი', N'ჭელიძე', 'F', '10A'),
+(N'ლელა', N'ჯაფარიძე', 'F', '9B'),
+(N'ნუგზარი', N'თოდუა', 'M', '9B'),
+(N'ვატო', N'ზარიძე', 'M', '10B'),
+(N'ელენე', N'სურგულაძე', 'F', '10B'),
+(N'თეკლა', N'ბერაძე', 'F', '9C'),
+(N'გიორგი', N'გორგაძე', 'M', '9C'),
+(N'გიორგი', N'ხარშილაძე', 'M', '10C');
+
+INSERT INTO TeacherPupil (TeacherID, PupilID) VALUES
+(1, 1),
+(1, 2),
+(1, 5);
+
+INSERT INTO TeacherPupil (TeacherID, PupilID) VALUES
+(2, 3),
+(2, 4),
+(2, 8);
+
+
+INSERT INTO TeacherPupil (TeacherID, PupilID) VALUES
+(3, 6),
+(3, 7),
+(3, 9);
+
+
+SELECT t.FirstName, t.LastName, t.Subject
+FROM Teacher t
+JOIN TeacherPupil tp ON t.TeacherID = tp.TeacherID
+JOIN Pupil p ON tp.PupilID = p.PupilID
+WHERE p.FirstName = N'გიორგი';

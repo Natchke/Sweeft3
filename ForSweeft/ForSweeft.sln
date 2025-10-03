@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForSweeft", "ForSweeft\ForSweeft.csproj", "{99923F04-3E6B-4FF6-9518-2F7E695DAE55}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SweeftTask9", "SweeftTask9\SweeftTask9.csproj", "{2A558E0C-BF9C-43A1-B21B-EE8A5D786968}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "task6.sqlscript", "task6.sqlscript", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\..\Desktop\SweeftSQL.sql = ..\..\..\Desktop\SweeftSQL.sql
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99923F04-3E6B-4FF6-9518-2F7E695DAE55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99923F04-3E6B-4FF6-9518-2F7E695DAE55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99923F04-3E6B-4FF6-9518-2F7E695DAE55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99923F04-3E6B-4FF6-9518-2F7E695DAE55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2A558E0C-BF9C-43A1-B21B-EE8A5D786968}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A558E0C-BF9C-43A1-B21B-EE8A5D786968}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A558E0C-BF9C-43A1-B21B-EE8A5D786968}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A558E0C-BF9C-43A1-B21B-EE8A5D786968}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {69AE3458-2609-4A54-B018-1BF1A27697AB}
+	EndGlobalSection
+EndGlobal
